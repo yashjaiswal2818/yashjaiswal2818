@@ -21,6 +21,12 @@
 
 <img src="assets/stack.svg" alt="TypeScript, React, Next.js, Python, FastAPI, Postgres, Rust and more" width="100%">
 
+## open source
+
+merged into [magic ui](https://github.com/magicuidesign/magicui): reduced-motion support for [WordRotate, SpinningText and SparklesText](https://github.com/magicuidesign/magicui/pull/1111), and for [marquee, meteors, orbiting circles, ripple and shimmer button](https://github.com/magicuidesign/magicui/pull/1119).
+
+still open: [six more effects in magic ui](https://github.com/magicuidesign/magicui/pull/1122), an [IFSC recognizer for presidio](https://github.com/data-privacy-stack/presidio/pull/2568) and [react 19 type fixes in motion-primitives](https://github.com/ibelick/motion-primitives/pull/191).
+
 ## lately
 
 <img src="assets/activity.svg" alt="my GitHub contribution graph" width="100%">
