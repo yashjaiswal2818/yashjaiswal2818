@@ -23,9 +23,9 @@
 
 ## open source
 
-merged into [magic ui](https://github.com/magicuidesign/magicui): reduced-motion support for [WordRotate, SpinningText and SparklesText](https://github.com/magicuidesign/magicui/pull/1111), and for [marquee, meteors, orbiting circles, ripple and shimmer button](https://github.com/magicuidesign/magicui/pull/1119).
+merged into [magic ui](https://github.com/magicuidesign/magicui): reduced-motion support for [WordRotate, SpinningText and SparklesText](https://github.com/magicuidesign/magicui/pull/1111), for [marquee, meteors, orbiting circles, ripple and shimmer button](https://github.com/magicuidesign/magicui/pull/1119), for [six gradient and shine effects](https://github.com/magicuidesign/magicui/pull/1122) and for [five effects built on motion](https://github.com/magicuidesign/magicui/pull/1125).
 
-still open: [six more effects in magic ui](https://github.com/magicuidesign/magicui/pull/1122), an [IFSC recognizer for presidio](https://github.com/data-privacy-stack/presidio/pull/2568) and [react 19 type fixes in motion-primitives](https://github.com/ibelick/motion-primitives/pull/191).
+still open: an [IFSC recognizer for presidio](https://github.com/data-privacy-stack/presidio/pull/2568) and [react 19 type fixes in motion-primitives](https://github.com/ibelick/motion-primitives/pull/191).
 
 ## lately
 
